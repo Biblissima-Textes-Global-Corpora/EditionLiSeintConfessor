@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<collection identifier="urn:cts:froLit:jns915">
+    <title>Wauchier de Denain, Vies de saints (Li Seint Confessor)</title>
+    <members>
+        <collection identifier="urn:cts:froLit:jns915.jns1742">
+            <title>Vie de saint Jérome</title>
+            <dublinCore>
+                <creator xmlns="http://purl.org/dc/terms/">Wauchier de Denain</creator>
+            </dublinCore>
+            <members>
+                <resource identifier="urn:cts:froLit:jns915.jns1742.ciham-fro1" filepath="./jns915.jns1742.ciham-fro1.xml">
+                    <title>Vie de saint Jérome</title>
+                    <description>Wauchier de Denain (2024). Vie de saint Jérome. In Li Seint Confessor : édition critique, éd. Ariane Pinche. Paris : Honoré Champion.</description>
+                </resource>
+            </members>
+        </collection>
+        <collection identifier="urn:cts:froLit:jns915.jns1743">
+            <title>Vie de saint Brice</title>
+            <dublinCore>
+                <creator xmlns="http://purl.org/dc/terms/">Wauchier de Denain</creator>
+            </dublinCore>
+            <members>
+                <resource identifier="urn:cts:froLit:jns915.jns1743.ciham-fro1" filepath="./jns915.jns1743.ciham-fro1.xml">
+                    <title>Vie de saint Brice</title>
+                    <description>Wauchier de Denain (2024). Vie de saint Brice. In Li Seint Confessor : édition critique, éd. Ariane Pinche. Paris : Honoré Champion.</description>
+                </resource>
+            </members>
+        </collection>
+        <collection identifier="urn:cts:froLit:jns915.jns1744">
+            <title>Vie de saint Benoit</title>
+            <dublinCore>
+                <creator xmlns="http://purl.org/dc/terms/">Wauchier de Denain</creator>
+            </dublinCore>
+            <members>
+                <resource identifier="urn:cts:froLit:jns915.jns1744.ciham-fro1" filepath="./jns915.jns1744.ciham-fro1.xml">
+                    <title>Vie de saint Benoit</title>
+                    <description>Wauchier de Denain (2024). Vie de saint Benoit. In Li Seint Confessor : édition critique, éd. Ariane Pinche. Paris : Honoré Champion.</description>
+                </resource>
+            </members>
+        </collection>
+        <collection identifier="urn:cts:froLit:jns915.jns1761">
+            <title>Vie de saint Marcel de Limoges</title>
+            <dublinCore>
+                <creator xmlns="http://purl.org/dc/terms/">Wauchier de Denain</creator>
+            </dublinCore>
+            <members>
+                <resource identifier="urn:cts:froLit:jns915.jns1761.ciham-fro1" filepath="./jns915.jns1761.ciham-fro1.xml">
+                    <title>Vie de saint Marcel de Limoges</title>
+                    <description>Wauchier de Denain (2024). Vie de saint Marcel de Limoges. In Li Seint Confessor : édition critique, éd. Ariane Pinche. Paris : Honoré Champion.</description>
+                </resource>
+            </members>
+        </collection>
+        <collection identifier="urn:cts:froLit:jns915.jns1856">
+            <title>Vie de saint Martin</title>
+            <dublinCore>
+                <creator xmlns="http://purl.org/dc/terms/">Wauchier de Denain</creator>
+            </dublinCore>
+            <members>
+                <resource identifier="urn:cts:froLit:jns915.jns1856.ciham-fro1" filepath="./jns915.jns1856.ciham-fro1.xml">
+                    <title>Vie de saint Martin</title>
+                    <description>Wauchier de Denain (2024). Vie de saint Martin. In Li Seint Confessor : édition critique, éd. Ariane Pinche. Paris : Honoré Champion.</description>
+                </resource>
+            </members>
+        </collection>
+        <collection identifier="urn:cts:froLit:jns915.jns1994">
+            <title>Vie de saint Alexis</title>
+            <dublinCore>
+                <creator xmlns="http://purl.org/dc/terms/">Wauchier de Denain</creator>
+            </dublinCore>
+            <members>
+                <resource identifier="urn:cts:froLit:jns915.jns1994.ciham-fro1" filepath="./jns915.jns1994.ciham-fro1.xml">
+                    <title>Vie de saint Alexis</title>
+                    <description>Wauchier de Denain (2024). Vie de saint Alexis. In Li Seint Confessor : édition critique, éd. Ariane Pinche. Paris : Honoré Champion.</description>
+                </resource>
+            </members>
+        </collection>
+        <collection identifier="urn:cts:froLit:jns915.jns2000">
+            <title>Vie de saint Gilles</title>
+            <dublinCore>
+                <creator xmlns="http://purl.org/dc/terms/">Wauchier de Denain</creator>
+            </dublinCore>
+            <members>
+                <resource identifier="urn:cts:froLit:jns915.jns2000.ciham-fro1" filepath="./jns915.jns2000.ciham-fro1.xml">
+                    <title>Vie de saint Gilles</title>
+                    <description>Wauchier de Denain (2024). Vie de saint Gilles. In Li Seint Confessor : édition critique, éd. Ariane Pinche. Paris : Honoré Champion.</description>
+                </resource>
+            </members>
+        </collection>
+        <collection identifier="urn:cts:froLit:jns915.jns2114">
+            <title>Vie de saint Nicolas</title>
+            <dublinCore>
+                <creator xmlns="http://purl.org/dc/terms/">Wauchier de Denain</creator>
+            </dublinCore>
+            <members>
+                <resource identifier="urn:cts:froLit:jns915.jns2114.ciham-fro1" filepath="./jns915.jns2114.ciham-fro1.xml">
+                    <title>Vie de saint Nicolas</title>
+                    <description>Wauchier de Denain (2024). Vie de saint Nicolas. In Li Seint Confessor : édition critique, éd. Ariane Pinche. Paris : Honoré Champion.</description>
+                </resource>
+            </members>
+        </collection>
+        <collection identifier="urn:cts:froLit:jns915.jns2117">
+            <title>Dialogues sur les vertus de saint Martin</title>
+            <dublinCore>
+                <creator xmlns="http://purl.org/dc/terms/">Wauchier de Denain</creator>
+            </dublinCore>
+            <members>
+                <resource identifier="urn:cts:froLit:jns915.jns2117.ciham-fro1" filepath="./jns915.jns2117.ciham-fro1.xml">
+                    <title>Dialogues sur les vertus de saint Martin</title>
+                    <description>Wauchier de Denain (2024). Dialogues sur les vertus de saint Martin. In Li Seint Confessor : édition critique, éd. Ariane Pinche. Paris : Honoré Champion.</description>
+                </resource>
+            </members>
+        </collection>
+    </members>
+</collection>
