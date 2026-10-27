@@ -7,18 +7,28 @@
    <titleStmt>
     <title>Vie de saint Alexis</title>
     <author>Wauchier de Denain</author>
+    <editor>Ariane Pinche</editor>
    </titleStmt>
    <publicationStmt>
     <publisher>Ariane Pinche</publisher>
     <date>2015-2021</date>
+    <availability>
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/3.0/fr/">creative commons CC BY-NC-SA 3.0 FR</licence>
+    </availability>
    </publicationStmt>
    <sourceDesc>
+    <bibl>
+     <author>Wauchier de Denain</author>,
+     <title level="m">Li Seint Confessor : édition critique</title>, éd. <editor>Ariane Pinche</editor>, <pubPlace>Paris</pubPlace> : <publisher>Honoré Champion</publisher>, <date when="2024">2024</date> (thèse d'Ariane Pinche).</bibl>
     <listWit>
      <witness xml:id="C1" corresp="#ms412" facs="https://gallica.bnf.fr/ark:/12148/btv1b84259980/f344.item">Paris, manuscrit fr. 412,
-      Bibliothèque nationale de France, <date when="1285">1285</date></witness>
+      Bibliothèque nationale de France, <date when="1285">1285</date>
+     </witness>
      <witness xml:id="C2" facs="https://gallica.bnf.fr/ark:/12148/btv1b107209247/f224.item">Paris,
-      manuscrit fr. 411, Bibliothèque nationale de France, <date notBefore="1300" notAfter="1400">14<hi rend="exp">e</hi> siècle</date></witness>
-     <witness xml:id="C3">London, manuscrit, Royal 20.D.VI, British Library, <date notBefore="1250" notAfter="1300">13<hi rend="exp">e</hi> siècle</date></witness>
+      manuscrit fr. 411, Bibliothèque nationale de France, <date notBefore="1300" notAfter="1400">14<hi rend="exp">e</hi> siècle</date>
+     </witness>
+     <witness xml:id="C3">London, manuscrit, Royal 20.D.VI, British Library, <date notBefore="1250" notAfter="1300">13<hi rend="exp">e</hi> siècle</date>
+     </witness>
     </listWit>
     <msDesc xml:id="ms412">
      <msIdentifier>
@@ -56,6 +66,9 @@
    </projectDesc>
   </encodingDesc>
   <profileDesc>
+   <langUsage>
+    <language ident="fro">Texte en ancien français</language>
+   </langUsage>
    <particDesc>
     <listPerson>
      <person xml:id="agabaron">
@@ -185,6 +198,9 @@
     </listPlace>
    </settingDesc>
   </profileDesc>
+  <revisionDesc>
+   <change when="2026-10-27">Structure de citation déclarée par refsDecl/citeStructure (Dapytains) ; entités du DTD développées ; en-tête normalisé.</change>
+  </revisionDesc>
  </teiHeader>
  <text n="edition">
   <body n="urn:cts:froLit:jns915.jns1994.ciham-fro1">

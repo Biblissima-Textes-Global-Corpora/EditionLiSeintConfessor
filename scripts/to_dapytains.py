@@ -42,7 +42,38 @@ def convert(path: Path) -> etree._Element:
     for i, r in enumerate(new):
         r.tail = old.tail
         enc.insert(idx + i, r)
+    add_edition_metadata(root)
+    etree.indent(root.find("t:teiHeader", NS), space=" ", level=1)   # element-only content; mixed content is left alone
     return root
+
+
+EDITION = f"""<bibl xmlns="{TEI}"><author>Wauchier de Denain</author>, <title level="m">Li Seint Confessor : édition critique</title>, éd. <editor>Ariane Pinche</editor>, <pubPlace>Paris</pubPlace> : <publisher>Honoré Champion</publisher>, <date when="2024">2024</date> (thèse d'Ariane Pinche).</bibl>"""
+
+
+def _el(xml: str):
+    """Parse a TEI fragment written without namespace declaration."""
+    return etree.fromstring(re.sub(r"^<(\w+)", rf'<\1 xmlns="{TEI}"', xml, count=1))
+
+
+def add_edition_metadata(root) -> None:
+    """Regular header (same blocks as the other corpora); idempotent. Editor, printed edition, licence, language, revision."""
+    x = lambda q: root.xpath(q, namespaces=NS)
+    fd = x("/t:TEI/t:teiHeader/t:fileDesc")[0]
+    if not x("//t:titleStmt/t:editor"):
+        x("//t:titleStmt/t:author")[0].addnext(_el("<editor>Ariane Pinche</editor>"))
+    if not x("//t:publicationStmt/t:availability"):
+        x("//t:publicationStmt")[0].append(_el('<availability><licence target="https://creativecommons.org/licenses/by-nc-sa/3.0/fr/">creative commons CC BY-NC-SA 3.0 FR</licence></availability>'))
+    else:
+        for lic in x("//t:publicationStmt//t:licence[not(@target)]"):
+            lic.set("target", "https://creativecommons.org/licenses/by-nc-sa/3.0/fr/")
+    sd = x("//t:sourceDesc")[0]
+    if not x("//t:sourceDesc/t:bibl[not(@xml:id)]"):
+        sd.insert(0, etree.fromstring(EDITION))
+    pd = x("/t:TEI/t:teiHeader/t:profileDesc")[0]
+    if not x("//t:profileDesc/t:langUsage"):
+        pd.insert(0, _el('<langUsage><language ident="fro">Texte en ancien français</language></langUsage>'))
+    if not x("/t:TEI/t:teiHeader/t:revisionDesc"):
+        pd.addnext(_el('<revisionDesc><change when="2026-10-27">Structure de citation déclarée par refsDecl/citeStructure (Dapytains) ; entités du DTD développées ; en-tête normalisé.</change></revisionDesc>'))
 
 
 def write(path: Path, root) -> None:

@@ -3,155 +3,168 @@
 <?xml-model href="../ODD/out/ODD_wauchier.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" n="3" type="G1">
   <teiHeader>
-    <fileDesc>
-      <titleStmt>
-        <title>Vie de saint Brice</title>
-        <author>Wauchier de Denain</author>
-      </titleStmt>
-      <publicationStmt>
-        <publisher>Ariane Pinche</publisher>
-        <availability>
-          <licence>creative commons CC BY-NC-SA 3.0 FR</licence>
-        </availability>
-        <date>2015-2021</date>
-        <idno>jns.915.jns1743.ciham-fro1</idno>
-      </publicationStmt>
-      <sourceDesc>
-        <listWit>
-          <witness xml:id="C1" corresp="#ms412" facs="https://gallica.bnf.fr/ark:/12148/btv1b84259980/f263.item">Paris, manuscrit fr.
-            412, Bibliothèque nationale de France, <date when="1285">1285</date></witness>
-          <witness xml:id="C2" facs="https://gallica.bnf.fr/ark:/12148/btv1b107209247/f174.item">Paris, manuscrit
-            fr. 411, Bibliothèque nationale de France, <date notBefore="1300" notAfter="1400">14<hi rend="exp">e</hi> siècle</date></witness>
-          <witness xml:id="C3">London, manuscrit, Royal 20.D.VI, British Library, <date notBefore="1250" notAfter="1300">13<hi rend="exp">e</hi> siècle</date></witness>
-        </listWit>
-        <msDesc xml:id="ms412">
-          <msIdentifier>
-            <settlement>Paris</settlement>
-            <repository>Bibliothèque nationale de France</repository>
-            <idno>fr. 00412</idno>
-          </msIdentifier>
-          <head>
-            <title>De seint Martin</title>
-            <origDate>1285</origDate>
-            <note>Notice tiré de la base Jonas, Anne-Françoise Leurquin et Marie-Laure Savoye,
+  <fileDesc>
+   <titleStmt>
+    <title>Vie de saint Brice</title>
+    <author>Wauchier de Denain</author>
+    <editor>Ariane Pinche</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>Ariane Pinche</publisher>
+    <availability>
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/3.0/fr/">creative commons CC BY-NC-SA 3.0 FR</licence>
+    </availability>
+    <date>2015-2021</date>
+    <idno>jns.915.jns1743.ciham-fro1</idno>
+   </publicationStmt>
+   <sourceDesc>
+    <bibl>
+     <author>Wauchier de Denain</author>,
+     <title level="m">Li Seint Confessor : édition critique</title>, éd. <editor>Ariane Pinche</editor>, <pubPlace>Paris</pubPlace> : <publisher>Honoré Champion</publisher>, <date when="2024">2024</date> (thèse d'Ariane Pinche).</bibl>
+    <listWit>
+     <witness xml:id="C1" corresp="#ms412" facs="https://gallica.bnf.fr/ark:/12148/btv1b84259980/f263.item">Paris, manuscrit fr.
+            412, Bibliothèque nationale de France, <date when="1285">1285</date>
+     </witness>
+     <witness xml:id="C2" facs="https://gallica.bnf.fr/ark:/12148/btv1b107209247/f174.item">Paris, manuscrit
+            fr. 411, Bibliothèque nationale de France, <date notBefore="1300" notAfter="1400">14<hi rend="exp">e</hi> siècle</date>
+     </witness>
+     <witness xml:id="C3">London, manuscrit, Royal 20.D.VI, British Library, <date notBefore="1250" notAfter="1300">13<hi rend="exp">e</hi> siècle</date>
+     </witness>
+    </listWit>
+    <msDesc xml:id="ms412">
+     <msIdentifier>
+      <settlement>Paris</settlement>
+      <repository>Bibliothèque nationale de France</repository>
+      <idno>fr. 00412</idno>
+     </msIdentifier>
+     <head>
+      <title>De seint Martin</title>
+      <origDate>1285</origDate>
+      <note>Notice tiré de la base Jonas, Anne-Françoise Leurquin et Marie-Laure Savoye,
               notice de "PARIS, Bibliothèque nationale de France, Manuscrits, fr. 00412" dans la
               base Jonas-IRHT/CNRS (permalink : <ref target="http://jonas.irht.cnrs.fr/manuscrit/45533">http://jonas.irht.cnrs.fr/manuscrit/45533</ref>). Consultation du 03/07/2015
             </note>
-          </head>
-          <msContents>
-            <msItemStruct>
-              <locus>fol.127r-fol.128r</locus>
-              <incipit>Ci conmence la vie de monsigneur seint Brice</incipit>
-              <explicit>ce nos otroit Cil qi vit et reigne par tout le siecle des siecles !
+     </head>
+     <msContents>
+      <msItemStruct>
+       <locus>fol.127r-fol.128r</locus>
+       <incipit>Ci conmence la vie de monsigneur seint Brice</incipit>
+       <explicit>ce nos otroit Cil qi vit et reigne par tout le siecle des siecles !
                 Amen</explicit>
-            </msItemStruct>
-          </msContents>
-        </msDesc>
-      </sourceDesc>
-    </fileDesc>
-    <encodingDesc>
-      <refsDecl n="default">
+      </msItemStruct>
+     </msContents>
+    </msDesc>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <refsDecl n="default">
     <citeStructure unit="chapter" match="/TEI/text/body/div[@type='chapter']" use="@n">
      <citeStructure unit="section" match="div[@type='section']" use="@n" delim="."/>
     </citeStructure>
    </refsDecl>
-      <variantEncoding method="parallel-segmentation" location="internal"/>
-      <projectDesc>
-        <p/>
-      </projectDesc>
-    </encodingDesc>
-    <profileDesc>
-      <particDesc>
-        <listPerson>
-          <person xml:id="armense">
-            <persName>Armense</persName>
-            <note type="biographical">Évêque de <placeName ref="#tours">Tours</placeName>,
+   <variantEncoding method="parallel-segmentation" location="internal"/>
+   <projectDesc>
+    <p/>
+   </projectDesc>
+  </encodingDesc>
+  <profileDesc>
+   <langUsage>
+    <language ident="fro">Texte en ancien français</language>
+   </langUsage>
+   <particDesc>
+    <listPerson>
+     <person xml:id="armense">
+      <persName>Armense</persName>
+      <note type="biographical">Évêque de <placeName ref="#tours">Tours</placeName>,
               successeur de <persName ref="#justinien">Justinien</persName> et de <persName ref="#brice">saint Brice</persName>.</note>
-          </person>
-          <person xml:id="brice">
-            <persName>Brice</persName>
-            <birth when="0377">377</birth>
-            <death when="0444">444</death>
-            <note type="biographical" source="https://www.wikidata.org/wiki/Q913528">
-              <surname type="complex">Saint Brice de Tours</surname>, ordonné évêque de Tours en
+     </person>
+     <person xml:id="brice">
+      <persName>Brice</persName>
+      <birth when="0377">377</birth>
+      <death when="0444">444</death>
+      <note type="biographical" source="https://www.wikidata.org/wiki/Q913528">
+       <surname type="complex">Saint Brice de Tours</surname>, ordonné évêque de Tours en
               397, successeur de <persName ref="#martin">saint Martin</persName>.</note>
-          </person>
-          <person xml:id="eustache">
-            <persName>Eustochies</persName>
-            <note type="biographical">Évêque de Tours, successeur de Brice.</note>
-          </person>
-          <person corresp="http://catalogue.bnf.fr/ark:/12148/cb119392246/PUBLIC" xml:id="jesus">
-            <persName>Jesu Crist</persName>
-            <birth when="0001">0</birth>
-            <death when="0030">33</death>
-            <note type="biographical" source="http://catalogue.bnf.fr/ark:/12148/cb11932173f">
-              <surname type="complex">Jésus-Christ</surname>, messie. Les chrétiens le reconnaissent
+     </person>
+     <person xml:id="eustache">
+      <persName>Eustochies</persName>
+      <note type="biographical">Évêque de Tours, successeur de Brice.</note>
+     </person>
+     <person corresp="http://catalogue.bnf.fr/ark:/12148/cb119392246/PUBLIC" xml:id="jesus">
+      <persName>Jesu Crist</persName>
+      <birth when="0001">0</birth>
+      <death when="0030">33</death>
+      <note type="biographical" source="http://catalogue.bnf.fr/ark:/12148/cb11932173f">
+       <surname type="complex">Jésus-Christ</surname>, messie. Les chrétiens le reconnaissent
               comme le fils unique de Dieu.</note>
-          </person>
-          <person xml:id="justien">
-            <persName>Justien</persName>
-            <note type="biographical">Évêque de Tours, successeur de <persName ref="#brice">saint
+     </person>
+     <person xml:id="justien">
+      <persName>Justien</persName>
+      <note type="biographical">Évêque de Tours, successeur de <persName ref="#brice">saint
                 Brice</persName> suite à son exil.</note>
-          </person>
-          <person corresp="http://catalogue.bnf.fr/ark:/12148/cb119423647/PUBLIC" xml:id="martin">
-            <persName>Martin</persName>
-            <birth when="0316">316</birth>
-            <death when="0397-11-08">397</death>
-            <note type="biographical" source="http://catalogue.bnf.fr/ark:/12148/cb119423647">
-              <surname type="complex">Saint Martin de Tours</surname>, né en Hongrie dans la colonie
+     </person>
+     <person corresp="http://catalogue.bnf.fr/ark:/12148/cb119423647/PUBLIC" xml:id="martin">
+      <persName>Martin</persName>
+      <birth when="0316">316</birth>
+      <death when="0397-11-08">397</death>
+      <note type="biographical" source="http://catalogue.bnf.fr/ark:/12148/cb119423647">
+       <surname type="complex">Saint Martin de Tours</surname>, né en Hongrie dans la colonie
               romaine de <placeName ref="#sabarie">Sabaria</placeName> en 316 et mort à <placeName ref="#conde">Candes</placeName> en France le 8 novembre 397.</note>
-          </person>
-        </listPerson>
-      </particDesc>
-      <settingDesc>
-        <listPlace>
-          <place xml:id="lodun" corresp="https://pleiades.stoa.org/places/138414">
-            <placeName>Lodun</placeName>
-            <location>
-              <geo>47.5, 0.5</geo>
-            </location>
-            <country type="pays">France</country>
-            <country type="civilisation">Occident</country>
-            <note>Ancien vicus de Laudiacum, mentionné dans le texte de Grégoire de Tours, actuelle
+     </person>
+    </listPerson>
+   </particDesc>
+   <settingDesc>
+    <listPlace>
+     <place xml:id="lodun" corresp="https://pleiades.stoa.org/places/138414">
+      <placeName>Lodun</placeName>
+      <location>
+       <geo>47.5, 0.5</geo>
+      </location>
+      <country type="pays">France</country>
+      <country type="civilisation">Occident</country>
+      <note>Ancien vicus de Laudiacum, mentionné dans le texte de Grégoire de Tours, actuelle
               ville de Montlouis-sur-Loire.</note>
-          </place>
-          <place corresp="http://catalogue.bnf.fr/ark:/12148/cb11935190r/PUBLIC" xml:id="lombardie">
-            <placeName>Lombardie</placeName>
-            <country type="pays">Italie</country>
-            <country type="civilisation">Occident</country>
-            <note>Région du Nord de l'Italie</note>
-          </place>
-          <place corresp="http://pleiades.stoa.org/places/423025" xml:id="rome">
-            <placeName>Rome</placeName>
-            <location>
-              <geo>41.891775, 12.486137</geo>
-            </location>
-            <country type="pays">Italie</country>
-            <country type="civilisation">Occident</country>
-            <note>Ville italienne, capitale de l'empire romain d'occident.</note>
-          </place>
-          <place corresp="http://pleiades.stoa.org/places/138255" xml:id="tours">
-            <placeName>Tors</placeName>
-            <location>
-              <geo>47.3925295, 0.691471</geo>
-            </location>
-            <country type="pays">France</country>
-            <country type="civilisation">Occident</country>
-            <note>Tours, ville du centre de la France.</note>
-          </place>
-          <place xml:id="vercelles" corresp="https://pleiades.stoa.org/places/383815">
-            <placeName>Verziaus</placeName>
-            <location>
-              <geo>45.321094, 8.426374</geo>
-            </location>
-            <country type="pays">France</country>
-            <country type="civilisation">Occident</country>
-            <note>Vercelles, ville de la Gaule Transpadane, située près du lac de Côme.</note>
-          </place>
-        </listPlace>
-      </settingDesc>
-    </profileDesc>
-  </teiHeader>
+     </place>
+     <place corresp="http://catalogue.bnf.fr/ark:/12148/cb11935190r/PUBLIC" xml:id="lombardie">
+      <placeName>Lombardie</placeName>
+      <country type="pays">Italie</country>
+      <country type="civilisation">Occident</country>
+      <note>Région du Nord de l'Italie</note>
+     </place>
+     <place corresp="http://pleiades.stoa.org/places/423025" xml:id="rome">
+      <placeName>Rome</placeName>
+      <location>
+       <geo>41.891775, 12.486137</geo>
+      </location>
+      <country type="pays">Italie</country>
+      <country type="civilisation">Occident</country>
+      <note>Ville italienne, capitale de l'empire romain d'occident.</note>
+     </place>
+     <place corresp="http://pleiades.stoa.org/places/138255" xml:id="tours">
+      <placeName>Tors</placeName>
+      <location>
+       <geo>47.3925295, 0.691471</geo>
+      </location>
+      <country type="pays">France</country>
+      <country type="civilisation">Occident</country>
+      <note>Tours, ville du centre de la France.</note>
+     </place>
+     <place xml:id="vercelles" corresp="https://pleiades.stoa.org/places/383815">
+      <placeName>Verziaus</placeName>
+      <location>
+       <geo>45.321094, 8.426374</geo>
+      </location>
+      <country type="pays">France</country>
+      <country type="civilisation">Occident</country>
+      <note>Vercelles, ville de la Gaule Transpadane, située près du lac de Côme.</note>
+     </place>
+    </listPlace>
+   </settingDesc>
+  </profileDesc>
+  <revisionDesc>
+   <change when="2026-10-27">Structure de citation déclarée par refsDecl/citeStructure (Dapytains) ; entités du DTD développées ; en-tête normalisé.</change>
+  </revisionDesc>
+ </teiHeader>
   <text n="edition">
     <body n="urn:cts:froLit:jns915.jns1743.ciham-fro1">
       <div n="1" type="chapter" facs="http://gallica.bnf.fr/ark:/12148/btv1b84259980/f263">
